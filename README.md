@@ -114,6 +114,7 @@ In addition to this KB, [Countercept article](https://www.countercept.com/our-th
 - [Rubeus](https://github.com/GhostPack/Rubeus/) - Rubeus is a C# toolset for raw Kerberos interaction and abuses
 - [Koadic](https://github.com/zerosum0x0/koadic) - Koadic, or COM Command & Control, is a Windows post-exploitation rootkit
 - [SILENTTRINITY](https://github.com/byt3bl33d3r/SILENTTRINITY) - A post-exploitation agent powered by Python, IronPython, C#/.NET
+* [CISA KEV and NVD CVE Vulnerability MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Zero-key MCP server for checking CISA Known Exploited Vulnerabilities and NVD CVE records during domain hardening audits.
 
 ### Videos
 
